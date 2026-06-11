@@ -1,0 +1,54 @@
+.profilePhotoSm {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.pullLeft {
+    float: left !important;
+}
+
+.textMuted {
+    color: #939598;
+}
+
+.pullRight {
+    float: right !important;
+}
+
+.h5 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.chatImage {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.wavyTypingText {
+    position: relative;
+}
+
+.wavyTypingText span {
+    position: relative;
+    display: inline-block;
+    animation: animate 1.5s ease-in-out infinite;
+    animation-delay: calc(0.1s * var(--i));
+}
+
+@keyframes animate {
+    0% {
+        transform: translateY(0px);
+    }
+
+    20% {
+        transform: translateY(-3px);
+    }
+
+    40%,
+    100% {
+        transform: translateY(0px);
+    }
+}
